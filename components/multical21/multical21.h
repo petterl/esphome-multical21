@@ -163,7 +163,7 @@ class Multical21Component : public PollingComponent,
 
   uint8_t meter_id_[4]{0};
   uint8_t aes_key_[16]{0};
-  psa_key_handle_t aes_key_handle_{0};  // PSA key handle for AES key
+  psa_key_id_t aes_key_handle_{0};
   bool aes_key_set_{false};
   // Note: keys are imported immediately when `set_key()` is called.
 
